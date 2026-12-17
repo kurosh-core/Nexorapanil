@@ -1,0 +1,3 @@
+name = "nexora-control"
+main = "nexora_control_worker.js"
+compatibility_date = "2026-12-16"
